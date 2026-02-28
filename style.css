@@ -1,0 +1,101 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0F172A; 
+    color: #E2E8F0;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+.glass {
+    background: rgba(30, 41, 59, 0.7) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.gradient-text {
+    background: linear-gradient(90deg, #60A5FA, #A5B4FC);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+
+section { 
+    padding: 60px 0;
+    display: flex; 
+    align-items: center;
+    background-color: #0F172A;
+}
+
+header, section {
+    scroll-margin-top: 80px;
+}
+
+.card-pop {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    position: relative;
+    z-index: 1;
+}
+
+.card-pop:hover {
+    transform: translateY(-10px) scale(1.03) !important; /* Aquí es donde se agranda */
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5) !important;
+    border-color: rgba(96, 165, 250, 0.5) !important;
+    z-index: 50;
+}
+
+
+input, textarea {
+    background-color: #1E293B !important;
+    border: 1px solid #334155 !important;
+    color: white !important;
+    border-radius: 0.75rem;
+    padding: 1rem;
+}
+
+input:focus, textarea:focus {
+    border-color: #3B82F6 !important;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+    outline: none;
+}
+
+.btn-primary {
+    background-color: #243d71;
+    color: white;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #263767;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.3);
+}
+
+
+@keyframes pulse-slow {
+    0%, 100% { opacity: 0.1; }
+    50% { opacity: 0.3; }
+}
+
+.animate-pulse-slow {
+    animation: pulse-slow 4s infinite;
+}
+footer{
+    background: rgba(30, 41, 59, 0.8) !important; 
+    backdrop-filter: blur(10px); 
+    border-top: 1px solid rgba(255, 255, 255, 0.1); 
+    color: #94A3B8; 
+}
